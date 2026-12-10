@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 44" role="img" aria-labelledby="title">
+  <title id="title">ELEISON abstract mark</title>
+  <g fill="#8586c7">
+    <path d="M2 2h10l5 5-5 5H2l5-5z"/>
+    <path d="M22 2h11l-5.5 5.5L33 13H22l-5-5.5z"/>
+    <path d="M5 15h8l5 5-5 5H5l4-5z"/>
+    <path d="M23 15h10v10H23l4-5z"/>
+    <path d="M2 29h10l5 5-5 5H2l5-5z"/>
+    <path d="M22 29h11l-5.5 5.5L33 40H22l-5-5.5z"/>
+  </g>
+  <path d="M17 2v10M18 15v10M17 29v10" fill="none" stroke="#c692b0" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="18" cy="22" r="2" fill="#ebcbdc"/>
+</svg>

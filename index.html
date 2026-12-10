@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ELEISON — writings, clothing, and other work.">
+  <meta name="theme-color" content="#f1f1f3">
+  <title>ELEISON</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="site-shell">
+    <header class="masthead">
+      <a class="brand" href="#home" data-tab-link="home" aria-label="ELEISON home">
+        <img class="brand-mark" src="assets/mark.svg" alt="">
+        <span class="site-name">ELEISON</span>
+      </a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="#writings" data-tab-link="writings" class="nav-link">Writings</a>
+        <a href="#clothing" data-tab-link="clothing" class="nav-link">Clothing</a>
+        <a href="#about" data-tab-link="about" class="nav-link">About</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- The landing page is intentionally minimal. -->
+      <section class="tab-panel landing is-visible" id="home" data-tab-panel="home" aria-labelledby="home-heading">
+        <h1 id="home-heading">Things made,<br><em>thought,</em> and collected.</h1>
+        <p class="landing-description">Writings, clothing, and other work.</p>
+      </section>
+
+      <section class="tab-panel" id="writings" data-tab-panel="writings" aria-labelledby="writings-heading" hidden>
+        <div class="page-heading">
+          <h1 id="writings-heading">Writings<span class="heading-period">.</span></h1>
+          <p class="page-intro">Essays, research, notes, and unfinished thoughts.</p>
+        </div>
+
+        <div class="entry-list">
+          <!-- Duplicate an entry row to add a new writing. -->
+          <article class="entry-row">
+            <time datetime="2026-12">December 2026</time>
+            <div class="entry-main">
+              <h2>A study in complexity</h2>
+              <p>Research note on markets and mathematics.</p>
+            </div>
+          </article>
+          <article class="entry-row">
+            <time datetime="2026-11">November 2026</time>
+            <div class="entry-main">
+              <h2>On systems and uncertainty</h2>
+              <p>An essay on philosophy and systems.</p>
+            </div>
+          </article>
+          <article class="entry-row">
+            <time datetime="2026-10">October 2026</time>
+            <div class="entry-main">
+              <h2>Working notes, no. 01</h2>
+              <p>Selected observations and fragments.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="clothing" data-tab-panel="clothing" aria-labelledby="clothing-heading" hidden>
+        <div class="page-heading">
+          <h1 id="clothing-heading">Clothing<span class="heading-period">.</span></h1>
+          <p class="page-intro">Garments, experiments, references, and objects in progress.</p>
+        </div>
+
+        <div class="object-grid">
+          <article class="object-card">
+            <div class="image-placeholder placeholder-blue" aria-label="Image placeholder for project one"><span>01</span><i></i></div>
+            <div class="object-info"><h2>Project name</h2><p>A short description of the garment or idea.</p></div>
+          </article>
+          <article class="object-card">
+            <div class="image-placeholder placeholder-pink" aria-label="Image placeholder for project two"><span>02</span><i></i></div>
+            <div class="object-info"><h2>Visual study</h2><p>Notes on construction, silhouette, or process.</p></div>
+          </article>
+          <article class="object-card">
+            <div class="image-placeholder placeholder-neutral" aria-label="Image placeholder for project three"><span>03</span><i></i></div>
+            <div class="object-info"><h2>In development</h2><p>A place for unfinished work and experiments.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="about" data-tab-panel="about" aria-labelledby="about-heading" hidden>
+        <div class="page-heading">
+          <h1 id="about-heading">About<span class="heading-period">.</span></h1>
+        </div>
+        <div class="about-copy">
+          <p class="about-lead">ELEISON is a space for work, experiments, and unfinished thoughts.</p>
+          <p>A collection of writing, research, clothing, images, and other things made along the way.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">© <span id="year">2026</span> ELEISON</footer>
+  </div>
+</body>
+</html>
